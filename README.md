@@ -1,1 +1,2 @@
 # editvcsroot
+otherdefaultbranch
